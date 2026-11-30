@@ -1,5 +1,5 @@
 import { useState } from "react";
-import styles from "../css/passwordInput.module.css";
+import styles from "../components/css/passwordInput.module.css";
 import { IoEye } from "react-icons/io5";
 import { FaEyeSlash } from "react-icons/fa6";
 

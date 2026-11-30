@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import styles from "../css/navbar.module.css";
+import styles from "../components/css/navbar.module.css";
 import { FiHome } from "react-icons/fi";
 import { MdOutlineExplore } from "react-icons/md";
 import { PiDeskBold } from "react-icons/pi";

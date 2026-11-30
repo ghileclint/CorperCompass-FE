@@ -1,4 +1,4 @@
-import styles from "../css/input.module.css";
+import styles from "../components/css/input.module.css";
 
 const TextInput = ({ label, placeholder }) => {
   return (

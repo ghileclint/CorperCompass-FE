@@ -1,4 +1,4 @@
-import styles from "../css/indicator.module.css";
+import styles from "../components/css/indicator.module.css";
 import { FaCheck } from "react-icons/fa";
 
 // We have three state (normal, pending, completed)

@@ -32,8 +32,6 @@ a {
   object-fit: cover;
 }
 
-
-
 .heading {
   margin-top: 30px;
   font-size: 28px;
@@ -69,7 +67,7 @@ a {
 }
 
 .btnContainer {
-  margin: 20px 0;
+  margin: 40px 0;
   display: flex;
   gap: 30px;
   flex-direction: column;
@@ -109,4 +107,10 @@ a {
 .footer a {
   color: var(--secondary-color);
   font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid var(--accent-color);
+  border-radius: 6px;
 }

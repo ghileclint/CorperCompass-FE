@@ -13,7 +13,8 @@ const CreateAccount = () => {
     // if form is valid
     navigate(ROUTES.NYSC_DETAILS);
   };
-
+  
+  
   return (
     <div className={styles.createAccountContainer}>
       <div className={styles.heading}>

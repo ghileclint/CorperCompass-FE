@@ -4,10 +4,15 @@ import popper from "../../assets/images/popper.png";
 import { IoLocation } from "react-icons/io5";
 import { BiRightArrowAlt } from "react-icons/bi";
 import Image from "../../assets/images/celebrate.png";
+import { useNavigate } from "react-router-dom";
+import { ROUTES } from "../../routes/routePaths";
 
 const AllSet = () => {
+  const navigate = useNavigate();
+
   const handleContinue = () => {
     // once validated
+    navigate(ROUTES.DASHBOARD)
   };
 
   return (
@@ -39,6 +44,7 @@ const AllSet = () => {
             text="Explore your dashboard"
             filled="btnFilled"
             icon={<BiRightArrowAlt />}
+            onClick={handleContinue}
           />
         </div>
       </div>
